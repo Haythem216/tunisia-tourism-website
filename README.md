@@ -26,9 +26,6 @@ Open `http://localhost:8080` and use the site navigation.
 
 - [Live site on LCSC](https://bonsai.lcsc.edu/hbaccar/CITPT-111/FinalProj/)
 
-## Screenshots or Demo
-
-Add screenshots of the home page, a city page, and the cost page, or rely on the live demo link above.
 
 ## What I Learned
 
